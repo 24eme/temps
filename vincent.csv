@@ -1,12 +1,14 @@
 Date;Client;Description;Temps (en heure);Categorie (Projet)
-2026-10-31;CIVA;TMA;3,5;TMA
-2026-10-31;CIVA;Evolution DR;21;Evolution DR
-2026-10-31;IVSO;TMA;3,5;TMA
-2026-10-31;IVBD;TMA;3,0;TMA
-2026-10-31;AVA;TMA;1,0;TMA
-2026-10-31;AVA;Dév;17,5;Lieu-dit Elargi
-2026-10-31;VinsIGP;TMA;7,0;TMA
-2026-10-31;Aurouze;TMA;3,5;TMA
-2026-10-31;Aurouze;Réunion;3,5;sprint carto suivi
-2026-10-31;Cahors;Dev;10,5;Forfait
-2026-10-31;CentreLoire;TMA;3,5;TMA
+2026-11-30;CIVA;TMA;10,5;TMA
+2026-11-30;IVSO;TMA;3,5;TMA
+2026-11-30;AVA;TMA;1,0;TMA
+2026-11-30;AVA;Dév;7,0;Lieu-dit Elargi
+2026-11-30;VinsIGP;TMA;10,5;TMA
+2026-11-30;Aurouze;TMA;7,0;TMA
+2026-11-30;Aurouze;Dév + Réunion;10,5;sprint carto suivi
+2026-11-30;Cahors;Dev;31,5;Forfait
+2026-11-30;CentreLoire;TMA;1,0;TMA
+2026-11-30;AMVM;TMA;1,0;TMA
+2026-11-30;ODGRhone;TMA;1,0;TMA
+2026-11-30;ODGProvence;TMA;2,0;TMA
+2026-11-30;TMA;Amlioration de la doc et assistance sur le forum;2,0;ORessource
