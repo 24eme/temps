@@ -2,12 +2,14 @@
 2026-11-30;Juricaf;AdminSys;3,5;AdminSys
 2026-11-30;IVSO;TMA;3,5;TMA
 2026-11-30;ODGProvence;TMA;3,5;TMA + Export FA
-2026-11-30;IGPAtltantique;Dev;3,5;Forfait
+2026-11-30;IGPAtlantique;Dev;3,5;Forfait
 2026-11-30;CNIV;TMA;2;TMA
 2026-11-30;ODGRhone;TMA DRev;3,5;TMA DREV
-2026-11-30;ODGRhone;TMA Controle;3,5;TMA Controle
+2026-11-30;ODGRhone;Sprint Controle;3,5;Controle
 2026-11-30;IR;TMA;7;TMA
-2026-11-30;Declarvins;AdminSys;3,5;AdminSys
+2026-11-30;IR;AdminSys;2;AdminSys
+2026-11-30;CIVP;AdminSys;1;AdminSys
+2026-11-30;IVSE;AdminSys;0,5;AdminSys
 2026-11-30;ADM;TMA;1;TMA
 2026-11-30;IVSE;TMA;3,5;TMA
 2026-11-30;AMVM;TMA;1;TMA
@@ -16,5 +18,5 @@
 2026-11-30;CentreLoire;TMA;1;TMA
 2026-11-30;ASSVAS;TMA;0,5;TMA
 2026-11-30;CIVP;Réserve olympique;10,5;ReserveInterpro
-2026-11-30;IGP;TMA;3,5;TMA
+2026-11-30;VinsIGP;TMA;3,5;TMA
 2026-11-30;IGPSudOuest;TMA;3,5;TMA
